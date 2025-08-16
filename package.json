@@ -1,0 +1,16 @@
+{
+  "name": "20-backendlistatareas",
+  "version": "1.0.0",
+  "description": "lista de tareas, poder agregar borrar y editar la lista de tareas",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "node.js",
+    "moduls",
+    "comans.js"
+  ],
+  "author": "Mamani Milton",
+  "license": "MIT"
+}
